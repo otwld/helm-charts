@@ -61,6 +61,38 @@ entries:
   - annotations:
       artifacthub.io/category: ai-machine-learning
       artifacthub.io/changes: |
+        - kind: changed
+          description: 'upgrade app version to v0.40.22'
+          links:
+            - name: 'Ollama release v0.40.22'
+              url: https://github.com/ollama/ollama/releases/tag/v0.40.22
+    apiVersion: v2
+    appVersion: 0.40.22
+    created: "2026-12-12T02:30:30.713481628Z"
+    description: Get up and running with large language models locally.
+    digest: 5f161a97501f2ec9c81608a5341df9060863addc82ddabdd0c2f84d7b0f4f85d
+    home: https://ollama.ai/
+    icon: https://ollama.ai/public/ollama.png
+    keywords:
+    - ai
+    - llm
+    - llama
+    - mistral
+    kubeVersion: ^1.16.0-0
+    maintainers:
+    - email: contact@otwld.com
+      name: OTWLD
+    name: ollama
+    sources:
+    - https://github.com/ollama/ollama
+    - https://github.com/otwld/ollama-helm
+    type: application
+    urls:
+    - https://github.com/otwld/helm-charts/releases/download/ollama-1.97.0/ollama-1.97.0.tgz
+    version: 1.97.0
+  - annotations:
+      artifacthub.io/category: ai-machine-learning
+      artifacthub.io/changes: |
         - kind: fixed
           description: '`service.ipFamilies` and `service.ipFamilyPolicy` no longer break rendering when `knative.enabled` is true'
         - kind: fixed
@@ -6440,4 +6472,4 @@ entries:
     urls:
     - https://github.com/otwld/helm-charts/releases/download/velero-ui-0.3.0/velero-ui-0.3.0.tgz
     version: 0.3.0
-generated: "2026-11-24T11:16:31.834515435Z"
+generated: "2026-12-12T02:30:30.713826253Z"
