@@ -86,7 +86,8 @@ spec:
           {{- range .Values.ollama.models.create }}
             {{- if .configMapRef }}
             - name: {{ .name }}-config-model-volume
-              mountPath: /models
+              mountPath: /models/{{ .name }}
+              subPath: {{ .name }}
             {{- end }}
           {{- end }}
           {{- with .Values.volumeMounts }}
@@ -127,7 +128,7 @@ spec:
                   {{- $allModels = append $allModels (printf "%s:latest" .name) }}
                 {{- end }}
                 {{- if .template }}
-                cat <<EOF > {{ include "ollama.modelsMountPath" $ }}/{{ .name }}
+                cat <<'EOF' > {{ include "ollama.modelsMountPath" $ }}/{{ .name }}
                 {{- .template | nindent 16 }}
                 EOF
                 /bin/ollama create {{ .name }} -f {{ include "ollama.modelsMountPath" $ }}/{{ .name }}
