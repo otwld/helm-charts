@@ -62,6 +62,38 @@ entries:
       artifacthub.io/category: ai-machine-learning
       artifacthub.io/changes: |
         - kind: changed
+          description: 'upgrade app version to v0.40.26'
+          links:
+            - name: 'Ollama release v0.40.26'
+              url: https://github.com/ollama/ollama/releases/tag/v0.40.26
+    apiVersion: v2
+    appVersion: 0.40.26
+    created: "2026-12-28T14:51:59.475355505Z"
+    description: Get up and running with large language models locally.
+    digest: 8597a4694c80ed9834aa722efb52fa481b9071917b05678207c376649996499c
+    home: https://ollama.ai/
+    icon: https://ollama.ai/public/ollama.png
+    keywords:
+    - ai
+    - llm
+    - llama
+    - mistral
+    kubeVersion: ^1.16.0-0
+    maintainers:
+    - email: contact@otwld.com
+      name: OTWLD
+    name: ollama
+    sources:
+    - https://github.com/ollama/ollama
+    - https://github.com/otwld/ollama-helm
+    type: application
+    urls:
+    - https://github.com/otwld/helm-charts/releases/download/ollama-1.99.0/ollama-1.99.0.tgz
+    version: 1.99.0
+  - annotations:
+      artifacthub.io/category: ai-machine-learning
+      artifacthub.io/changes: |
+        - kind: changed
           description: 'upgrade app version to v0.40.23'
           links:
             - name: 'Ollama release v0.40.23'
@@ -6508,4 +6540,4 @@ entries:
     urls:
     - https://github.com/otwld/helm-charts/releases/download/velero-ui-0.3.0/velero-ui-0.3.0.tgz
     version: 0.3.0
-generated: "2026-12-17T13:26:36.744337831Z"
+generated: "2026-12-28T14:51:59.47565146Z"
